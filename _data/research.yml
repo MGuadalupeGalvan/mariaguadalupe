@@ -38,7 +38,7 @@ publications:
     topic: governance
     with: "Vicente Cuñat and Mireia Giné"
     ref: "*Review of Finance*, 2016, 20(5): 1799–1834"
-    links: [["Working paper", "https://www.iza.org/publications/dp/8538/say-pays-shareholder-voice-and-firm-performance"]]
+    links: [["Journal", "https://doi.org/10.1093/rof/rfv056"], ["Working paper", "https://www.iza.org/publications/dp/8538/say-pays-shareholder-voice-and-firm-performance"]]
   - title: "Who Lives in the C-Suite? Organizational Structure and the Division of Labor in Top Management"
     topic: competition
     with: "Hongyi Li and Julie Wulf"
@@ -68,16 +68,16 @@ publications:
     topic: competition
     with: "Vicente Cuñat"
     ref: "*Journal of Labor Economics*, 2009, 27(2): 179–212"
-    links: [["Working paper", "https://www.iza.org/publications/dp/2408/globalization-and-the-provision-of-incentives-inside-the-firm-the-effect-of-foreign-competition"]]
+    links: [["Journal", "https://doi.org/10.1086/599817"], ["Working paper", "https://www.iza.org/publications/dp/2408/globalization-and-the-provision-of-incentives-inside-the-firm-the-effect-of-foreign-competition"]]
   - title: "Executive Compensation and Competition in the Banking and Financial Sectors"
     topic: competition
     with: "Vicente Cuñat"
     ref: "*Journal of Banking & Finance*, 2009, 33(3): 495–504"
-    links: [["Working paper", "https://www.iza.org/publications/dp/1123/executive-compensation-and-competition-in-the-banking-and-financial-sectors"]]
+    links: [["Journal", "https://doi.org/10.1016/j.jbankfin.2008.09.003"], ["Working paper", "https://www.iza.org/publications/dp/1123/executive-compensation-and-competition-in-the-banking-and-financial-sectors"]]
   - title: "Product Market Competition, Returns to Skill and Wage Inequality"
     topic: competition
     ref: "*Journal of Labor Economics*, 2007, 25(3): 439–474"
-    links: [["Working paper", "https://www.iza.org/publications/dp/1556/product-market-competition-returns-to-skill-and-wage-inequality"]]
+    links: [["Journal", "https://doi.org/10.1086/513299"], ["Working paper", "https://www.iza.org/publications/dp/1556/product-market-competition-returns-to-skill-and-wage-inequality"]]
   - title: "How Does Product Market Competition Shape Incentive Contracts?"
     topic: competition
     with: "Vicente Cuñat"
@@ -86,7 +86,7 @@ publications:
   - title: "The Hidden Costs of Fixed Term Contracts: The Impact on Work Accidents"
     topic: labor
     ref: "*Labour Economics*, 2003, 10(3): 339–357"
-    links: [["Working paper", "https://eprints.lse.ac.uk/20064"]]
+    links: [["Journal", "https://doi.org/10.1016/S0927-5371(02)00136-7"], ["Working paper", "https://eprints.lse.ac.uk/20064"]]
 
 working_papers:
   - title: "Which Soft Skills Matter, and Which Can Be Trained? Experimental Evidence from Job Seekers"

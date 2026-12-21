@@ -1,7 +1,6 @@
 ---
 title: "CV"
 permalink: /cv/
-author_profile: true
 ---
 
 ## Academic positions

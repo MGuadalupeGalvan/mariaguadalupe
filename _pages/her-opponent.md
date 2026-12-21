@@ -1,11 +1,11 @@
 ---
 title: "Her Opponent"
 permalink: /her-opponent/
-author_profile: true
 ---
 
-{% include base_path %}
-<p><img class="wide-picture" src="{{ base_path }}/images/her-opponent-illustration.jpg" alt="Illustration of two debate candidates at podiums, one in a red jacket and one in a dark suit and tie, both without faces."></p>
+<div class="opening">
+<img src="{{ '/images/her-opponent-illustration.jpg' | relative_url }}" alt="Illustration of two debate candidates at podiums, one in a red jacket and one in a dark suit and tie, both without faces.">
+<div markdown="1">
 
 *Her Opponent* is a re-staging of excerpts of the 2016 US presidential debates with the genders of the candidates reversed. I created it with Joe Salvatore (New York University), who directed it.
 
@@ -15,12 +15,15 @@ It was first performed in New York in January 2017, and ran Off-Broadway from Ma
 
 [Project website](https://www.heropponent.com/) · [Watch the full performance](https://www.youtube.com/watch?v=HJ9FdRaTGEo) · [Teaching case](https://publishing.insead.edu/case/her-opponent)
 
-<div class="picture-pair">
-  <img src="{{ base_path }}/images/her-opponent-rehearsal-1.jpg" alt="An actor rehearses at a music stand, arms open, with footage of the original debate projected behind her.">
-  <img src="{{ base_path }}/images/her-opponent-rehearsal-2.jpg" alt="Two actors rehearse at music stands in a classroom while two people watch from a table.">
 </div>
-<p class="picture-note">Rehearsals for <em>Her Opponent</em>.</p>
+</div>
 
+## Rehearsals
+
+<div class="pics">
+  <img src="{{ '/images/her-opponent-rehearsal-1.jpg' | relative_url }}" alt="An actor rehearses at a music stand, arms open, with footage of the original debate projected behind her.">
+  <img src="{{ '/images/her-opponent-rehearsal-2.jpg' | relative_url }}" alt="Two actors rehearse at music stands in a classroom while two people watch from a table.">
+</div>
 ## Talks
 
 - [Public conference on *Her Opponent*](https://www.fundacionareces.es/memoria/en/economy-and-gender.html), Fundación Ramón Areces, 2019

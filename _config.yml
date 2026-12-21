@@ -231,7 +231,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: plain
       author_profile: true
 
 

@@ -1,7 +1,6 @@
 ---
 title: "Teaching"
 permalink: /teaching/
-author_profile: true
 ---
 
 ## Current courses

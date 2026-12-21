@@ -1,95 +1,133 @@
+# The topics on the Research page, in the order shown. Each paper below has a "topic" that matches one of these keys.
+topics:
+  - key: norms
+    title: "Norms and culture inside organizations"
+  - key: boundaries
+    title: "Productivity, innovation and the boundaries of the firm"
+  - key: labor
+    title: "Labor markets, skills and minimum wages"
+  - key: competition
+    title: "Product market competition and the internal organization of firms"
+  - key: governance
+    title: "Corporate governance"
+
 # All papers. To add one, copy a block and edit it. Order here = order on the page.
 # To add a PDF, put it in the "files" folder and link to it as "/files/name.pdf".
 publications:
   - title: "Proven Tactics for Improving Teams' Psychological Safety"
+    topic: norms
     with: "Chris Rider, Antoine Ferrère, Zsófia Belovai and Florian Englmaier"
     ref: "*MIT Sloan Management Review*, 2023"
     links: [["Article", "https://sloanreview.mit.edu/article/proven-tactics-for-improving-teams-psychological-safety/"]]
   - title: "More Women in Tech? Evidence from a Field Experiment Addressing Social Identity"
+    topic: norms
     with: "Lucía Del Carpio"
     ref: "*Management Science*, 2022, 68(5): 3196–3218"
     links: [["Journal", "https://doi.org/10.1287/mnsc.2021.4035"], ["Working paper", "https://docs.iza.org/dp11876.pdf"]]
   - title: "Price and Probability: Decomposing the Takeover Effects of Anti-Takeover Provisions"
+    topic: governance
     with: "Vicente Cuñat and Mireia Giné"
     ref: "*Journal of Finance*, 2020, 75(5): 2591–2629"
     links: [["Journal", "https://doi.org/10.1111/jofi.12908"]]
   - title: "Individual Identity and Organizational Identification: Evidence from a Field Experiment"
+    topic: norms
     with: "Zoe Kinias and Florian Schloderer"
     ref: "*AEA Papers and Proceedings*, 2020, 110: 193–198"
     links: [["Journal", "https://doi.org/10.1257/pandp.20201092"]]
   - title: "“Say” Pays! Shareholder Voice and Firm Performance"
+    topic: governance
     with: "Vicente Cuñat and Mireia Giné"
     ref: "*Review of Finance*, 2016, 20(5): 1799–1834"
     links: [["Working paper", "https://www.iza.org/publications/dp/8538/say-pays-shareholder-voice-and-firm-performance"]]
   - title: "Who Lives in the C-Suite? Organizational Structure and the Division of Labor in Top Management"
+    topic: competition
     with: "Hongyi Li and Julie Wulf"
     ref: "*Management Science*, 2014, 60(4): 824–844"
     links: [["Journal", "https://doi.org/10.1287/mnsc.2013.1795"], ["Working paper", "https://www.nber.org/papers/w17846"]]
   - title: "Corporate Governance and Value: Evidence from “Close Calls” on Shareholder Governance Proposals"
+    topic: governance
     with: "Vicente Cuñat and Mireia Giné"
     ref: "*Journal of Applied Corporate Finance*, 2013, 25(1): 44–54"
     links: [["Journal", "https://doi.org/10.1111/j.1745-6622.2013.12005.x"]]
   - title: "Innovation and Foreign Ownership"
+    topic: boundaries
     with: "Olga Kuzmina and Catherine Thomas"
     ref: "*American Economic Review*, 2012, 102(7): 3594–3627"
     links: [["Journal", "https://doi.org/10.1257/aer.102.7.3594"], ["Working paper", "https://www.nber.org/papers/w16573"]]
   - title: "The Vote Is Cast: The Effect of Corporate Governance on Shareholder Value"
+    topic: governance
     with: "Vicente Cuñat and Mireia Giné"
     ref: "*Journal of Finance*, 2012, 67(5): 1943–1977"
     links: [["Journal", "https://doi.org/10.1111/j.1540-6261.2012.01776.x"], ["Working paper", "https://www.nber.org/papers/w16574"]]
   - title: "The Flattening Firm and Product Market Competition: The Effect of Trade Liberalization on Corporate Hierarchies"
+    topic: competition
     with: "Julie Wulf"
     ref: "*American Economic Journal: Applied Economics*, 2010, 2(4): 105–127"
     links: [["Journal", "https://doi.org/10.1257/app.2.4.105"], ["Working paper", "https://www.nber.org/papers/w14491"]]
   - title: "Globalization and the Provision of Incentives inside the Firm"
+    topic: competition
     with: "Vicente Cuñat"
     ref: "*Journal of Labor Economics*, 2009, 27(2): 179–212"
     links: [["Working paper", "https://www.iza.org/publications/dp/2408/globalization-and-the-provision-of-incentives-inside-the-firm-the-effect-of-foreign-competition"]]
   - title: "Executive Compensation and Competition in the Banking and Financial Sectors"
+    topic: competition
     with: "Vicente Cuñat"
     ref: "*Journal of Banking & Finance*, 2009, 33(3): 495–504"
     links: [["Working paper", "https://www.iza.org/publications/dp/1123/executive-compensation-and-competition-in-the-banking-and-financial-sectors"]]
   - title: "Product Market Competition, Returns to Skill and Wage Inequality"
+    topic: competition
     ref: "*Journal of Labor Economics*, 2007, 25(3): 439–474"
     links: [["Working paper", "https://www.iza.org/publications/dp/1556/product-market-competition-returns-to-skill-and-wage-inequality"]]
   - title: "How Does Product Market Competition Shape Incentive Contracts?"
+    topic: competition
     with: "Vicente Cuñat"
     ref: "*Journal of the European Economic Association*, 2005, 3(5): 1058–1082"
     links: [["Journal", "https://doi.org/10.1162/1542476054729437"]]
   - title: "The Hidden Costs of Fixed Term Contracts: The Impact on Work Accidents"
+    topic: labor
     ref: "*Labour Economics*, 2003, 10(3): 339–357"
     links: [["Working paper", "https://eprints.lse.ac.uk/20064"]]
 
 working_papers:
   - title: "Which Soft Skills Matter, and Which Can Be Trained? Experimental Evidence from Job Seekers"
+    topic: labor
     with: "Johanna Roth and Alexandra Roulet"
     ref: "2026"
   - title: "The Birth of a Multinational: Innovation and Foreign Acquisitions"
+    topic: boundaries
     with: "Jim Goldman, Veronica Rappoport and Christian Roerig"
     ref: "2026"
   - title: "Publish and Perish? Hyper-Competitive Culture, Performance and Well-being in Academia"
+    topic: norms
     with: "Daisy Pollenne and Kaisa Snellman"
     ref: "2025"
   - title: "Clarity, Communication and Trust in Teams: Evidence from an Agile Organization"
+    topic: norms
     ref: "2024"
   - title: "Fostering Psychological Safety in Teams: Evidence from an RCT"
+    topic: norms
     with: "Silvia Castro and Florian Englmaier"
-    ref: "2022"
+    ref: "R&R at *Management Science*"
   - title: "The Perfect Match: Assortative Matching in Mergers and Acquisitions"
+    topic: boundaries
     with: "Veronica Rappoport, Bernard Salanié and Catherine Thomas"
-    ref: "2024"
+    ref: "R&R at the *Journal of Political Economy*"
   - title: "Escaping the S-Curve, Is Agile the Answer?"
+    topic: competition
     with: "Yves Doz"
     ref: "2019"
   - title: "Competition and Private Benefits of Control"
+    topic: governance
     with: "Fangzhou Shi and Francisco Pérez-González"
-    ref: "R&R at the *Review of Financial Studies* (permanent working paper)"
 
 in_progress:
   - title: "Minimum Wages and Firms"
+    topic: labor
     with: "Claire Lelarge and Jeteesha Foley"
   - title: "Minimum Wage Elasticities: The Perfect Storm"
+    topic: labor
   - title: "Why Do Firms Innovate? Evidence from Productivity, Prices and Quantities"
+    topic: boundaries
     with: "Jim Goldman and Bryan Ng"
 
 policy:

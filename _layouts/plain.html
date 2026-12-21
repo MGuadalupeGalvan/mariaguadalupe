@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.permalink == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ '/images/favicon-32x32.png' | relative_url }}" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ '/images/apple-touch-icon-180x180.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/plain.css' | relative_url }}">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<nav aria-label="Main">{% for l in site.data.navigation.main %}<a href="{{ l.url | relative_url }}"{% if l.url == page.url %} aria-current="page"{% endif %}>{{ l.title }}</a>{% endfor %}</nav>
+</div></header>
+{% assign parts = content | split: '<h2' %}
+{% if page.home %}
+<div class="wrap home">
+<aside>
+<img src="{{ '/images/' | append: page.photo | relative_url }}" alt="Maria Guadalupe presenting her research" width="700" height="770">
+<h1>{{ site.title }}</h1>
+{% for l in page.side %}<p>{{ l | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+{% endfor %}
+</aside>
+<main>
+<div class="intro">{{ parts[0] }}</div>
+<div class="pair">{% for p in parts offset: 1 %}<section><h2{{ p }}</section>
+{% endfor %}</div>
+</main>
+</div>
+{% else %}
+<main class="wrap page">
+<h1>{{ page.title }}</h1>
+{{ parts[0] }}
+{% for p in parts offset: 1 %}{% assign h = p | split: '</h2>' %}<section class="row"><h2{{ h[0] }}</h2><div>{{ h[1] }}</div></section>
+{% endfor %}
+</main>
+{% endif %}
+<footer><div class="wrap">© {{ 'now' | date: "%Y" }} {{ site.title }}</div></footer>
+</body>
+</html>

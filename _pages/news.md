@@ -1,20 +1,18 @@
 ---
 title: "News"
 permalink: /news/
-author_profile: true
 ---
 
 <!-- Newest first. To add an item, copy one of the blocks below. -->
 
 ## 2026
 
-**November.** The French Expert Group on the minimum wage, of which I am a member, published its [2026 report](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf) (in French).
-
-{% include base_path %}
 <figure class="news-figure">
-  <a href="{{ base_path }}/images/smic-2026-infographic.jpg"><img src="{{ base_path }}/images/smic-2026-infographic.jpg" alt="Infographic in French summarising the 2026 report of the Expert Group on the minimum wage: labour cost at the minimum wage up 7.8% from January to December 2026; minimum wage at about 63% of the median wage; more than 14% of employees affected by the December 2026 increase; purchasing power; sectors and firm sizes; and simulated employment effects."></a>
+  <a href="{{ '/images/smic-2026-infographic.jpg' | relative_url }}"><img src="{{ '/images/smic-2026-infographic.jpg' | relative_url }}" alt="Infographic in French summarising the 2026 report of the Expert Group on the minimum wage: labour cost at the minimum wage up 7.8% from January to December 2026; minimum wage at about 63% of the median wage; more than 14% of employees affected by the December 2026 increase; purchasing power; sectors and firm sizes; and simulated employment effects."></a>
   <figcaption>Infographic: Groupe d’experts sur le Smic, Haut-commissariat à la Stratégie et au Plan. <a href="https://www.strategie-plan.gouv.fr/groupe-dexperts-sur-le-smic">Source</a>. Click the image to enlarge.</figcaption>
 </figure>
+
+**November.** The French Expert Group on the minimum wage, of which I am a member, published its [2026 report](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf) (in French).
 
 In the press: [Le groupe d’experts sur le smic s’inquiète de la « smicardisation » de la France](https://www.lemonde.fr/politique/article/2026/11/27/le-groupe-d-experts-sur-le-smic-s-inquiete-de-la-smicardisation-du-pays_6815906_823448.html), *Le Monde*; [Salaires : le groupe d’experts opposé au coup de pouce sur le Smic](https://www.boursorama.com/actualite-economique/actualites/salaires-le-groupe-d-experts-oppose-au-coup-de-pouce-sur-le-smic-59d769e98fc0bcb80b802e77b30d611f), Boursorama.
 

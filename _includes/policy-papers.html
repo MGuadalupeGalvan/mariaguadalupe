@@ -1,0 +1,3 @@
+<ul class="papers">
+{% for p in site.data.research.policy %}<li><span class="t">{{ p.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% if p.with %}<span class="a">with {{ p.with }}</span>{% endif %}<span class="r">{{ p.ref | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if p.links %}<span class="l">{% for l in p.links %}{% assign first = l[1] | slice: 0 %}<a href="{% if first == "/" %}{{ l[1] | relative_url }}{% else %}{{ l[1] }}{% endif %}">{{ l[0] }}</a>{% endfor %}</span>{% endif %}</span></li>
+{% endfor %}</ul>

@@ -1,0 +1,6 @@
+{% include base_path %}
+<ol class="papers">
+{% for p in include.list %}
+<li><span class="papers__title">{{ p.title | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>{% if p.with %}<br>with {{ p.with }}{% endif %}{% if p.ref %}<br>{{ p.ref | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}{% if p.links %}<span class="papers__links">{% for l in p.links %} {% assign first = l[1] | slice: 0 %}<a href="{% if first == "/" %}{{ base_path }}{% endif %}{{ l[1] }}">{{ l[0] }}</a>{% endfor %}</span>{% endif %}</li>
+{% endfor %}
+</ol>

@@ -41,3 +41,30 @@
     "vendor/font-awesome/solid",
     "vendor/font-awesome/brands"
 ;
+
+/* Paper lists */
+.papers { padding-left: 1.4em; }
+.papers li { margin-bottom: 1em; line-height: 1.5; }
+.papers__title { font-weight: 600; }
+.papers__links { white-space: nowrap; }
+.papers__links a { margin-left: 0.6em; }
+.page__meta:empty, .page__footer-follow { display: none; }
+
+/* Show the page at once, with no fade-in */
+#main, #main *, .page__footer, .page__footer *, .masthead, .masthead__inner-wrap, .masthead__menu * { animation: none !important; }
+
+/* Menu: four links that wrap on small screens, so no hidden menu is needed */
+.greedy-nav > button { display: none !important; }
+.greedy-nav .visible-links { display: flex; flex-wrap: wrap; align-items: center; }
+@media (max-width: 600px) {
+  .greedy-nav .visible-links .masthead__menu-item--lg { flex: 1 0 100%; padding-right: 0; }
+  .greedy-nav a { margin: 0 1.2rem 0 0; padding: 0.3rem 0; }
+}
+
+/* Photo: shown small because the file is only 133 pixels wide */
+.author__avatar img { width: 110px; max-width: 110px; }
+
+/* Pictures on the News page */
+.news-figure { display: block; margin: 0 0 1.5em; }
+.news-figure img { display: block; width: 100%; max-width: 440px; border: 1px solid #ddd; border-radius: 4px; }
+.news-figure figcaption { max-width: 440px; font-family: inherit; }

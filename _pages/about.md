@@ -16,15 +16,21 @@ I am an organizational economist and Professor of Economics at INSEAD, where I h
 
 Before INSEAD, I was on the faculty of Columbia Business School. I have a PhD in Economics from the London School of Economics.
 
+## Research
+
+I study how firms organize themselves, and how they adapt when the world around them changes: when competition increases, ownership changes, minimum wages rise, or new ways of working such as agile appear. I look at what this means for firms' productivity and innovation, and for the people who work in them: their pay, their skills, and the norms and culture they work in. I use large firm-level datasets and field experiments with organizations.
+
 ## Academic leadership
 
 - President, Society for Institutional and Organizational Economics (SIOE)
 - Program Director, Organizational Economics group, Centre for Economic Policy Research (CEPR)
 - Department Editor for Strategy, *Management Science*
 
-## Research
+## Teaching and work with companies
 
-I study how firms organize themselves, and what that means for their performance and for the people who work in them. My research covers pay and incentives, hierarchies, corporate governance, mergers and multinationals, innovation, and culture inside organizations. I work with large firm-level datasets and run field experiments with organizations. My current projects are on minimum wages and firms, innovation and productivity, and how workplace norms affect people and teams.
+I teach how to design organizations: strategy, structure and incentives, and agile transformation. My courses are in INSEAD's MBA, Executive MBA, Master in Management and Executive Education programmes, and I also teach organizational economics to PhD students.
+
+I work closely with companies and collaborate with them on research to develop new insights on organizations, for example with Novartis and ING. I also write case studies on companies that have changed how they work.
 
 ## Economic policy work
 

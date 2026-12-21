@@ -14,6 +14,8 @@ redirect_from:
 
 I am an organizational economist and Professor of Economics at INSEAD, where I hold the Mark Pathy MBA'98D Chair in Organizational Economics and Productivity.
 
+I am President of the Society for Institutional and Organizational Economics and direct the Organizational Economics programme at CEPR. I am also a member of the expert group that advises the French Prime Minister on the minimum wage, and of Spain's Productivity Board.
+
 Before INSEAD, I was on the faculty of Columbia Business School. I have a PhD in Economics from the London School of Economics.
 
 ## Research
@@ -40,9 +42,11 @@ I bring my research into policy. My goal is to incorporate firms' organizational
 
 - France: member of the Expert Group that advises the Prime Minister on setting the minimum wage
 - Spain: member of the Productivity Board, an independent body set up by the government, which reports each year on productivity
+- France, 2020–2025: former member of the Council of Economic Analysis (Conseil d'analyse économique), which advises the Prime Minister
 
 ## Other roles
 
 - Co-Director, James M. and Cathleen D. Stone Center for the Study of Wealth Inequality, INSEAD
 - Board member, INSEAD Foundation
+- Fellow, European Economic Association
 - Co-creator of [*Her Opponent*]({{ '/her-opponent/' | relative_url }}), a play that restaged the 2016 US presidential debates with the genders of the candidates reversed

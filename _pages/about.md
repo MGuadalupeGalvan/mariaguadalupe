@@ -8,7 +8,7 @@ redirect_from:
 
 I am a Professor of Economics at INSEAD, where I hold the Mark Pathy MBA'98D Chair in Organizational Economics and Productivity. I am Co-Director of the James M. and Cathleen D. Stone Center for the Study of Wealth Inequality.
 
-As a scholar in organizational economics, I study how firms are organized inside and how productive they are: how they allocate tasks, evaluate and pay people, and adopt new technology, and what that means for how the gains are shared.
+I study how firms are organized and how they perform. I look at how they allocate tasks, evaluate and pay people, and adopt new technology, and at how the gains are shared.
 
 My work has examined how globalization and competition shape pay, incentives and hierarchies inside firms, how corporate governance affects firm performance, and how multinationals choose the firms they acquire. My current research looks at how norms and corporate culture affect individual choices and organizational outcomes, and at the structure of low-income work.
 

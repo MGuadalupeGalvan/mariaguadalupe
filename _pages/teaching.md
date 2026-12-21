@@ -6,7 +6,7 @@ author_profile: true
 
 ## Current courses
 
-- **Strategy, Structure and Incentives**, INSEAD
+- **Strategy, Structure and Incentives**, INSEAD. Watch: [a session of the MBA class](https://intheknow.insead.edu/video/strategy-structure-incentives-prof-maria-guadalupe-insead-mba-class-experience) (video, INSEAD)
 - **Agile Bootcamp**, INSEAD
 - **Organizational Economics**, PhD, INSEAD
 

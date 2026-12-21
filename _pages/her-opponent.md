@@ -21,6 +21,10 @@ It was first performed in New York in January 2017, and ran Off-Broadway from Ma
 </div>
 <p class="picture-note">Rehearsals for <em>Her Opponent</em>.</p>
 
+## Talks
+
+- [Public conference on *Her Opponent*](https://www.fundacionareces.es/memoria/en/economy-and-gender.html), Fundación Ramón Areces, 2019
+
 ## In the press
 
 - [He Said, She Said: Gender-Bending the Presidential Debates](https://www.nytimes.com/2017/01/30/theater/he-said-she-said-gender-bending-the-presidential-debates.html), *The New York Times*, 2017

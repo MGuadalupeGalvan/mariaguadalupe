@@ -65,3 +65,11 @@ footer{border-top:1px solid #dfe1e4;color:var(--grey);font-size:15px;padding:14p
 @media(max-width:680px){.research-open{grid-template-columns:1fr}.research-open p{font-size:18px}}
 .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 26px}
 .strip img{display:block;width:100%;height:auto}
+
+/* centred name with the menu below */
+.top .wrap{flex-direction:column;align-items:center;gap:8px;padding-top:26px;padding-bottom:12px}
+.top .name{font-size:42px;font-weight:600;line-height:1.15;color:var(--dark);margin:0;padding:0;text-align:center}
+.top nav{justify-content:center;gap:0 36px}
+.home aside p:first-of-type{font-size:18px;font-weight:600;color:var(--dark);margin-top:14px}
+.page>h1{font-size:28px}
+@media(max-width:680px){.top .wrap{padding-top:18px}.top .name{font-size:32px}.top nav{gap:0 20px}.page>h1{font-size:26px}}

@@ -13,7 +13,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+{% if page.home %}<h1 class="name">{{ site.title }}</h1>{% else %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endif %}
 <nav aria-label="Main">{% for l in site.data.navigation.main %}<a href="{{ l.url | relative_url }}"{% if l.url == page.url %} aria-current="page"{% endif %}>{{ l.title }}</a>{% endfor %}</nav>
 </div></header>
 {% assign parts = content | split: '<h2' %}
@@ -21,7 +21,6 @@
 <div class="wrap home">
 <aside>
 <img src="{{ '/images/' | append: page.photo | relative_url }}" alt="Maria Guadalupe presenting her research" width="700" height="770">
-<h1>{{ site.title }}</h1>
 {% for l in page.side %}<p>{{ l | markdownify | remove: '<p>' | remove: '</p>' }}</p>
 {% endfor %}
 </aside>

@@ -3,4 +3,4 @@ title: "CV"
 permalink: /cv/
 ---
 
-Link to a CV
+[Curriculum vitae (PDF)]({{ '/files/maria-guadalupe-cv.pdf' | relative_url }}), December 2026

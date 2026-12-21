@@ -145,6 +145,10 @@ policy:
   - title: "Salaire minimum interprofessionnel de croissance : Rapport du groupe d’experts"
     ref: "Annual report of the French Expert Group on the minimum wage, as group member, 2025"
     links: [["PDF", "https://www.tresor.economie.gouv.fr/Articles/284b121f-b187-4280-b327-05f18064c3fa/files/1d1d1848-48bb-40a9-a14f-585b8072e716"]]
+  - title: "The Missing Link: Why Economic Policy Needs Organisational Economics"
+    with: "Florian Englmaier and Alfonso Gambardella"
+    ref: "*VoxEU*, 2025"
+    links: [["Column", "https://cepr.org/voxeu/columns/missing-link-why-economic-policy-needs-organisational-economics"]]
   - title: "The Economics of Organisational Strategy"
     with: "Ghazala Azmat, Florian Englmaier, Alfonso Gambardella, Raffaella Sadun and Catherine Thomas"
     ref: "*VoxEU*, 2024"
@@ -176,3 +180,7 @@ policy:
     with: "Hongyi Li and Julie Wulf"
     ref: "*The European Business Review*, 2012, pp. 9–13"
     links: [["PDF", "https://www.insead.edu/sites/insead/files/assets/faculty-personal-site/maria-guadalupe/documents/The%20Rise%20of%20the%20Functional%20Manager.pdf"]]
+  - title: "Innovation and Foreign Ownership"
+    with: "Olga Kuzmina and Catherine Thomas"
+    ref: "*VoxEU*, 2011"
+    links: [["Column", "https://cepr.org/voxeu/columns/innovation-and-foreign-ownership"]]

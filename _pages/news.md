@@ -8,7 +8,7 @@ author_profile: true
 
 ## 2026
 
-**December.** The French Expert Group on the minimum wage, of which I am a member, published its [2026 report](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf) (in French).
+**November.** The French Expert Group on the minimum wage, of which I am a member, published its [2026 report](https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-12-11%20-%20Rapport%20SMIC/Rapport_Smic_2026_11_12_26_final_0.pdf) (in French).
 
 {% include base_path %}
 <figure class="news-figure">
@@ -28,7 +28,7 @@ In the press: [El comité de expertos reclama una estrategia nacional de product
 
 ## 2025
 
-**December.** The French Expert Group on the minimum wage, of which I am a member, published its [annual report](https://www.tresor.economie.gouv.fr/Articles/284b121f-b187-4280-b327-05f18064c3fa/files/1d1d1848-48bb-40a9-a14f-585b8072e716) (in French).
+**November.** The French Expert Group on the minimum wage, of which I am a member, published its [annual report](https://www.tresor.economie.gouv.fr/Articles/284b121f-b187-4280-b327-05f18064c3fa/files/1d1d1848-48bb-40a9-a14f-585b8072e716) (in French).
 
 In the press: [Le groupe d’experts sur le smic s’inquiète de la compression des salaires](https://www.lemonde.fr/politique/article/2025/11/27/le-groupe-d-expert-sur-le-smic-s-inquiete-de-la-compression-des-salaires_6655112_823448.html), *Le Monde*; [Le groupe d’experts sur le Smic recommande une hausse de 1,4%, sans coup de pouce](https://www.france24.com/fr/info-en-continu/20251127-le-groupe-d-experts-sur-le-smic-recommande-une-hausse-de-1-4-sans-coup-de-pouce), France 24.
 

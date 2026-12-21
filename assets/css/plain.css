@@ -73,3 +73,8 @@ footer{border-top:1px solid #dfe1e4;color:var(--grey);font-size:15px;padding:14p
 .home aside p:first-of-type{font-size:18px;font-weight:600;color:var(--dark);margin-top:14px}
 .page>h1{font-size:28px}
 @media(max-width:680px){.top .wrap{padding-top:18px}.top .name{font-size:32px}.top nav{gap:0 20px}.page>h1{font-size:26px}}
+
+/* closing photo, about page */
+.closing{padding-bottom:26px}
+.closing img{width:100%;height:auto;min-height:170px;object-fit:cover}
+.closing figcaption{font-size:14.5px;color:var(--grey);margin-top:6px}

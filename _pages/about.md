@@ -20,6 +20,8 @@ Before INSEAD, I was on the faculty of Columbia Business School. I have a PhD in
 
 I study how firms organize themselves, and how they adapt when the world around them changes: when competition increases, ownership changes, minimum wages rise, or new ways of working such as agile appear. I look at what this means for firms' productivity and innovation, and for the people who work in them. I use large firm-level datasets and field experiments with organizations.
 
+My work has been published in the *American Economic Review*, the *Journal of Finance*, *Management Science* and the *Journal of Labor Economics*, among others.
+
 ## Academic leadership
 
 - President, Society for Institutional and Organizational Economics (SIOE)

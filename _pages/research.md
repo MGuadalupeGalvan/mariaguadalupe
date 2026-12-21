@@ -14,3 +14,7 @@ permalink: /research/
 {% endfor %}
 <h2 id="policy-and-other-writing">Policy and other writing</h2>
 {% include policy-papers.html %}
+<h2 id="insead-knowledge">INSEAD Knowledge articles</h2>
+<ul>
+{% for k in site.data.research.knowledge %}<li><a href="{{ k.url }}">{{ k.title }}</a>{% if k.with %}, with {{ k.with }}{% endif %}, {{ k.year }}</li>
+{% endfor %}</ul>

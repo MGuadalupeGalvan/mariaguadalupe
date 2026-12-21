@@ -184,3 +184,55 @@ policy:
     with: "Olga Kuzmina and Catherine Thomas"
     ref: "*VoxEU*, 2011"
     links: [["Column", "https://cepr.org/voxeu/columns/innovation-and-foreign-ownership"]]
+
+# Short articles in INSEAD Knowledge, newest first
+knowledge:
+  - title: "Effective Strategies for Building and Boosting Psychological Safety"
+    with: "Mark Mortensen, Nathan Furr and Henrik Bresman"
+    year: 2023
+    url: "https://knowledge.insead.edu/leadership-organisations/effective-strategies-building-and-boosting-psychological-safety"
+  - title: "The Rising Importance of Soft Skills in Driving Productivity"
+    with: "Bryan Ng"
+    year: 2022
+    url: "https://knowledge.insead.edu/economics-finance/rising-importance-soft-skills-driving-productivity"
+  - title: "Aligning Individual and Organisational Values"
+    with: "Zoe Kinias and Florian Schloderer"
+    year: 2021
+    url: "https://knowledge.insead.edu/leadership-organisations/aligning-individual-and-organisational-values"
+  - title: "The Fundamentals of Transforming from Matrix to Agile"
+    with: "Yves Doz"
+    year: 2021
+    url: "https://knowledge.insead.edu/strategy/fundamentals-transforming-matrix-agile"
+  - title: "Not Everyone Can Be Agile"
+    with: "Yves Doz"
+    year: 2021
+    url: "https://knowledge.insead.edu/strategy/not-everyone-can-be-agile"
+  - title: "Turn the Office Into a Lab"
+    year: 2020
+    url: "https://knowledge.insead.edu/economics-finance/turn-office-lab"
+  - title: "Why Firms Should Conduct Randomized Controlled Trials"
+    year: 2018
+    url: "https://knowledge.insead.edu/leadership-organisations/why-firms-should-conduct-randomized-controlled-trials"
+  - title: "Three Ways to Make Your Organisation Agile"
+    year: 2018
+    url: "https://knowledge.insead.edu/leadership-organisations/three-ways-make-your-organisation-agile"
+  - title: "How to Get More Women to Work in Tech"
+    with: "Lucía Del Carpio"
+    year: 2018
+    url: "https://knowledge.insead.edu/career/how-get-more-women-work-tech"
+  - title: "Gender Bending Can Challenge Our Biases"
+    year: 2017
+    url: "https://knowledge.insead.edu/leadership-organisations/gender-bending-can-challenge-our-biases"
+  - title: "Anti-Takeover Provisions Backfire"
+    year: 2017
+    url: "https://knowledge.insead.edu/economics-finance/anti-takeover-provisions-backfire"
+  - title: "Why You Should Give Investors Greater Say on CEO Pay"
+    year: 2016
+    url: "https://knowledge.insead.edu/economics-finance/why-you-should-give-investors-greater-say-ceo-pay"
+  - title: "Collaborating to Compete"
+    year: 2015
+    url: "https://knowledge.insead.edu/economics-finance/collaborating-compete"
+  - title: "The Cause and Effect of Better Decision-Making"
+    with: "Lucía Del Carpio"
+    year: 2015
+    url: "https://knowledge.insead.edu/leadership-organisations/cause-and-effect-better-decision-making"

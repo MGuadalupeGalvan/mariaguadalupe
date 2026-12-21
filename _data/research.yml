@@ -112,10 +112,6 @@ working_papers:
     topic: boundaries
     with: "Veronica Rappoport, Bernard Salanié and Catherine Thomas"
     ref: "R&R at the *Journal of Political Economy*"
-  - title: "Escaping the S-Curve, Is Agile the Answer?"
-    topic: competition
-    with: "Yves Doz"
-    ref: "2019"
   - title: "Competition and Private Benefits of Control"
     topic: governance
     with: "Fangzhou Shi and Francisco Pérez-González"
@@ -156,6 +152,9 @@ policy:
     with: "Yves Doz"
     ref: "*The European Business Review*, 2021"
     links: [["Article", "https://www.europeanbusinessreview.com/five-critical-aspects-of-a-successful-transformation-from-matrix-to-agile/"]]
+  - title: "Escaping the S-Curve, Is Agile the Answer?"
+    with: "Yves Doz"
+    ref: "Working paper, 2019"
   - title: "Her Opponent"
     with: "Joe Salvatore"
     ref: "Documentary theater re-creation of the 2016 US presidential debates with genders inverted, 2017"

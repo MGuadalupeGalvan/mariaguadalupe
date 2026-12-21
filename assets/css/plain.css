@@ -81,3 +81,11 @@ footer{border-top:1px solid #dfe1e4;color:var(--grey);font-size:15px;padding:14p
 
 .page-intro{font-size:20px;line-height:1.5;color:var(--dark);max-width:900px;margin-top:10px}
 @media(max-width:680px){.page-intro{font-size:18px}}
+
+/* accent colour: section titles, their lines, current page in the menu */
+:root{--accent:#a1431f}
+.top a:hover,.top a[aria-current]{border-color:var(--accent)}
+.top a.name:hover{border-color:transparent}
+.top a[aria-current]{color:var(--accent)}
+.pair h2,.row h2{color:var(--accent)}
+.pair h2,.row{border-top:2px solid var(--accent)}

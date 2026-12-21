@@ -2,14 +2,19 @@
 topics:
   - key: norms
     title: "Norms and culture inside organizations"
+    about: "How norms, identity and psychological safety shape who joins an organization and how teams work."
   - key: boundaries
     title: "Productivity, innovation and the boundaries of the firm"
+    about: "Why firms innovate, why they merge, and what happens to their innovation behavior when they change owners."
   - key: labor
     title: "Labor markets, skills and minimum wages"
+    about: "How firms respond to minimum wages, and how skills and contracts affect workers."
   - key: competition
     title: "Product market competition and the internal organization of firms"
+    about: "How competition changes pay, incentives and hierarchies inside firms."
   - key: governance
     title: "Corporate governance"
+    about: "How shareholder votes and takeover defenses affect the value and performance of firms."
 
 # All papers. To add one, copy a block and edit it. Order here = order on the page.
 # To add a PDF, put it in the "files" folder and link to it as "/files/name.pdf".

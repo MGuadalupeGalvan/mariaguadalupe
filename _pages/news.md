@@ -7,6 +7,15 @@ permalink: /news/
 
 ## 2026
 
+**December.** I attended the closing press conference of the Tech Creators Summit at the Élysée, and the dinner in honor of the Tech Creators and the Centre for Economic Policy Research (CEPR), hosted by President Emmanuel Macron and the Prime Minister of the Netherlands, Rob Jetten.
+
+About the Tech Creators Summit: [Eight firms back joint projects to help Europe compete in AI race](https://www.france24.com/en/live-news/20261202-eight-firms-back-joint-projects-to-help-europe-compete-in-ai-race), France 24; [Élysée page](https://www.elysee.fr/en/emmanuel-macron/2026/12/02/tech-creators-summit-in-paris).
+
+<div class="strip">
+<a href="{{ '/images/elysee-2026-summit.jpg' | relative_url }}"><img src="{{ '/images/elysee-2026-summit.jpg' | relative_url }}" alt="Closing press conference of the Tech Creators Summit, 2 December 2026" width="1200" height="800"></a>
+<a href="{{ '/images/elysee-2026-dinner.jpg' | relative_url }}"><img src="{{ '/images/elysee-2026-dinner.jpg' | relative_url }}" alt="The dinner in honor of the Tech Creators and the Centre for Economic Policy Research" width="1200" height="800"></a>
+</div>
+
 <figure class="news-figure">
   <a href="{{ '/images/smic-2026-infographic.jpg' | relative_url }}"><img src="{{ '/images/smic-2026-infographic.jpg' | relative_url }}" alt="Infographic in French summarising the 2026 report of the Expert Group on the minimum wage: labour cost at the minimum wage up 7.8% from January to December 2026; minimum wage at about 63% of the median wage; more than 14% of employees affected by the December 2026 increase; purchasing power; sectors and firm sizes; and simulated employment effects."></a>
   <figcaption>Infographic: Groupe d’experts sur le Smic, Haut-commissariat à la Stratégie et au Plan. <a href="https://www.strategie-plan.gouv.fr/groupe-dexperts-sur-le-smic">Source</a>. Click the image to enlarge.</figcaption>

@@ -61,6 +61,9 @@ publications:
     links: [["Working paper", "https://eprints.lse.ac.uk/20064"]]
 
 working_papers:
+  - title: "Which Soft Skills Matter, and Which Can Be Trained? Experimental Evidence from Job Seekers"
+    with: "Johanna Roth and Alexandra Roulet"
+    ref: "2026"
   - title: "The Birth of a Multinational: Innovation and Foreign Acquisitions"
     with: "Jim Goldman, Veronica Rappoport and Christian Roerig"
     ref: "2026"
@@ -86,8 +89,6 @@ in_progress:
   - title: "Minimum Wages and Firms"
     with: "Claire Lelarge and Jeteesha Foley"
   - title: "Minimum Wage Elasticities: The Perfect Storm"
-  - title: "Soft-Skills Training and Employment"
-    with: "Alexandra Roulet and Johanna Roth"
   - title: "Why Do Firms Innovate? Evidence from Productivity, Prices and Quantities"
     with: "Jim Goldman and Bryan Ng"
 

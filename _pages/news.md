@@ -13,6 +13,7 @@ About the Tech Creators Summit: [Eight firms back joint projects to help Europe 
 
 <div class="strip">
 <a href="{{ '/images/elysee-2026-summit.jpg' | relative_url }}"><img src="{{ '/images/elysee-2026-summit.jpg' | relative_url }}" alt="Closing press conference of the Tech Creators Summit, 2 December 2026" width="1200" height="800"></a>
+<a href="{{ '/images/elysee-2026-room.jpg' | relative_url }}"><img src="{{ '/images/elysee-2026-room.jpg' | relative_url }}" alt="The Élysée reception room set for the dinner, with a screen reading Building Europe together in many languages" width="1200" height="800"></a>
 <a href="{{ '/images/elysee-2026-dinner.jpg' | relative_url }}"><img src="{{ '/images/elysee-2026-dinner.jpg' | relative_url }}" alt="The dinner in honor of the Tech Creators and the Centre for Economic Policy Research" width="1200" height="800"></a>
 </div>
 

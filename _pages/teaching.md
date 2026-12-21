@@ -21,6 +21,7 @@ The first two are taught in the MBA, Executive MBA, Master in Management and Exe
 ## Cases and simulations
 
 - Agile transformation simulation, with LiveCase
+- Beyond the Target: L’Oréal’s Gender Inequity Dilemma, Case A (2026), with Mark Stabile
 - [Breaking Away from Firm Boundaries: Baldor’s Journey to Developing a Daily Banking Proposition](https://publishing.insead.edu/case/breaking-away-firm-boundaries-baldors-journey-developing-a-daily-banking-proposition) (2025)
 - [A Living Wage at Michelin](https://publishing.insead.edu/case/a-living-wage-michelin) (2025)
 - [Her Opponent: An Experiment in Perception](https://publishing.insead.edu/case/her-opponent) (2018), with Sujin Jang. Video case

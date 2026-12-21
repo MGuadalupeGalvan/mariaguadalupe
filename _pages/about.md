@@ -28,7 +28,7 @@ I study how firms organize themselves, and how they adapt when the world around 
 
 ## Teaching and work with companies
 
-I teach how to design organizations: strategy, structure and incentives, and agile transformation. My courses are in INSEAD's MBA, Executive MBA, Master in Management and Executive Education programmes, and I also teach organizational economics to PhD students.
+I teach how to design organizations to fit a firm's strategy (Strategy, Structure and Incentives), and how to transform a firm into a system of decentralized, empowered teams (the Agile Bootcamp). My courses are in INSEAD's MBA, Executive MBA, Master in Management and Executive Education programmes, and I also teach organizational economics to PhD students.
 
 I work closely with companies and collaborate with them on research to develop new insights on organizations, for example with Novartis and ING. I also write case studies on companies that have changed how they work.
 

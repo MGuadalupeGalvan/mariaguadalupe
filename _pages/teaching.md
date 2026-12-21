@@ -7,7 +7,7 @@ author_profile: true
 ## Current courses
 
 - **Strategy, Structure and Incentives**, INSEAD
-- **Agile Bootcamp**, INSEAD (on campus and online)
+- **Agile Bootcamp**, INSEAD
 - **Organizational Economics**, PhD, INSEAD
 
 The first two are taught in the MBA, Executive MBA, Master in Management and Executive Education programmes.
@@ -23,15 +23,15 @@ The first two are taught in the MBA, Executive MBA, Master in Management and Exe
 
 - Agile transformation simulation, with LiveCase
 - [Breaking Away from Firm Boundaries: Baldor’s Journey to Developing a Daily Banking Proposition](https://publishing.insead.edu/case/breaking-away-firm-boundaries-baldors-journey-developing-a-daily-banking-proposition) (2025)
-- A Living Wage at Michelin (2025)
-- Her Opponent: An Experiment in Perception (2018), with Sujin Jang. Video case and teaching note
-- Embracing Digital: ING’s Journey to a New Way of Working, Parts 1 to 4 (2017), with Lucía Del Carpio and Yves Doz
-- Buurtzorg: Driving Innovation in Healthcare (2015)
-- Volkswagen Trucks in Brazil (2015)
-- Based in Britain: Harnessing Competitive Advantage in and outside Motorsport Valley (2015)
-- Odebrecht Entrepreneurial Technology (2011)
-- Compensation Plans at Pearson and Day Securities (2009), with Ann Bartel
-- MacAfee Building Supply (2009), with Ann Bartel, Rachel Griffith and Andrew Neely
+- [A Living Wage at Michelin](https://publishing.insead.edu/case/a-living-wage-michelin) (2025)
+- [Her Opponent: An Experiment in Perception](https://publishing.insead.edu/case/her-opponent) (2018), with Sujin Jang. Video case
+- Embracing Digital: ING’s Pioneering Journey to Agile, [Part 1](https://publishing.insead.edu/case/embracing-digital-ings-pioneering-journey-agile-part-1) and [Part 2](https://publishing.insead.edu/case/embracing-digital-ings-pioneering-journey-agile-part-2) (2017), with Lucía Del Carpio, Yves Doz and Nancy Brandwein
+- [Volkswagen Trucks at a (Bumpy) Brazilian Crossroad: Choosing a Production Strategy for a Developing Economy](https://publishing.insead.edu/case/volkswagen-trucks-a-bumpy-brazilian-crossroad-choosing-a-production-strategy-a-developing-economy) (2017), with Nancy Brandwein
+- Buurtzorg: Driving Innovation in Health Care with a New Organizational Paradigm, [Case A](https://publishing.insead.edu/case/buurtzorg-a-driving-innovation-health-care-a-new-organizational-paradigm) and [Case B](https://publishing.insead.edu/case/buurtzorg-b-driving-innovation-health-care-a-new-organizational-paradigm) (2017), with Lucía Del Carpio and Gerard Sullivan
+- [Based in Britain: Harnessing Competitive Advantage in and outside Motorsport Valley](https://publishing.insead.edu/case/based-britain-harnessing-competitive-advantage-and-outside-motorsport-valley) (2016), with Nancy Brandwein
+- [Odebrecht Entrepreneurial Technology](https://caseworks.business.columbia.edu/caseworks/odebrecht-entrepreneurial-technology) (2011)
+- [Compensation Plans at Pearson & Daye Securities](https://caseworks.business.columbia.edu/caseworks/compensation-plans-pearson-daye-securities) (2009), with Ann Bartel
+- [MacAfee Building Supply: Improving Performance Across Retail Stores](https://caseworks.business.columbia.edu/caseworks/macafee-building-supply-improving-performance-across-retail-stores) (2009), with Ann Bartel, Rachel Griffith and Andrew Neely
+- [Texas PetroChemical: Designing an Effective Incentive Program](https://caseworks.business.columbia.edu/caseworks/texas-petrochemical-designing-effective-incentive-program) (2008), with Ann Bartel
+- [The DaimlerChrysler Merger: Why Didn’t It Succeed?](https://caseworks.business.columbia.edu/caseworks/daimlerchrysler-merger-why-didnt-it-succeed) (2008), with Ann Bartel
 - Executive Compensation: Rewards for Success or Unnecessary Excess? (2008). Research brief
-- Texas PetroChemical: incentive program design (2008), with Ann Bartel
-- The DaimlerChrysler Merger (2008), with Ann Bartel

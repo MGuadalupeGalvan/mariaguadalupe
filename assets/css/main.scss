@@ -68,3 +68,15 @@
 .news-figure { display: block; margin: 0 0 1.5em; }
 .news-figure img { display: block; width: 100%; max-width: 440px; border: 1px solid #ddd; border-radius: 4px; }
 .news-figure figcaption { max-width: 440px; font-family: inherit; }
+
+/* Pictures on the Her Opponent page */
+.wide-picture { display: block; width: 100%; border-radius: 4px; }
+.picture-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; }
+.picture-pair img { width: 100%; border-radius: 4px; }
+.page__content .picture-note { font-size: 0.8em; margin-top: 0.5em; }
+
+/* Small screens: let the menu scroll with the page, so it never covers the content */
+@media (max-width: 600px) {
+  .masthead { position: static !important; }
+  body { padding-top: 0 !important; }
+}

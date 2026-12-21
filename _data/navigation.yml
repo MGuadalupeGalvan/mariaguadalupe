@@ -4,6 +4,8 @@ main:
     url: /research/
   - title: "Teaching"
     url: /teaching/
+  - title: "Her Opponent"
+    url: /her-opponent/
   - title: "News"
     url: /news/
   - title: "CV"

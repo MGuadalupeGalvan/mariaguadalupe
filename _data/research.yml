@@ -121,7 +121,7 @@ policy:
   - title: "Her Opponent"
     with: "Joe Salvatore"
     ref: "Documentary theater re-creation of the 2016 US presidential debates with genders inverted, 2017"
-    links: [["Description", "https://www.insead.edu/print/pdf/node/27061"]]
+    links: [["More about the project", "/her-opponent/"]]
   - title: "The Rise of the Functional Manager: Changes Afoot in the C-Suite"
     with: "Hongyi Li and Julie Wulf"
     ref: "*The European Business Review*, 2012, pp. 9–13"

@@ -78,3 +78,6 @@ footer{border-top:1px solid #dfe1e4;color:var(--grey);font-size:15px;padding:14p
 .closing{padding-bottom:26px}
 .closing img{width:100%;height:auto;min-height:170px;object-fit:cover}
 .closing figcaption{font-size:14.5px;color:var(--grey);margin-top:6px}
+
+.page-intro{font-size:20px;line-height:1.5;color:var(--dark);max-width:900px;margin-top:10px}
+@media(max-width:680px){.page-intro{font-size:18px}}

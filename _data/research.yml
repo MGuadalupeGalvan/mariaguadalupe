@@ -145,6 +145,10 @@ policy:
   - title: "Salaire minimum interprofessionnel de croissance : Rapport du groupe d’experts"
     ref: "Annual report of the French Expert Group on the minimum wage, as group member, 2025"
     links: [["PDF", "https://www.tresor.economie.gouv.fr/Articles/284b121f-b187-4280-b327-05f18064c3fa/files/1d1d1848-48bb-40a9-a14f-585b8072e716"]]
+  - title: "The Economics of Organisational Strategy"
+    with: "Ghazala Azmat, Florian Englmaier, Alfonso Gambardella, Raffaella Sadun and Catherine Thomas"
+    ref: "*VoxEU*, 2024"
+    links: [["Column", "https://cepr.org/voxeu/columns/economics-organisational-strategy"]]
   - title: "Que faut-il attendre des mécanismes de partage de la valeur ?"
     with: "Camille Landais and David Sraer"
     ref: "*Les notes du conseil d’analyse économique*, no. 79, 2023"

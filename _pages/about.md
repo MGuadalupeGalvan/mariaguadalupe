@@ -14,8 +14,6 @@ redirect_from:
 
 I am an organizational economist and Professor of Economics at INSEAD, where I hold the Mark Pathy MBA'98D Chair in Organizational Economics and Productivity.
 
-I am President of the Society for Institutional and Organizational Economics and direct the Organizational Economics programme at CEPR. I am also a member of the expert group that advises the French Prime Minister on the minimum wage, and of Spain's Productivity Board.
-
 Before INSEAD, I was on the faculty of Columbia Business School. I have a PhD in Economics from the London School of Economics.
 
 ## Research

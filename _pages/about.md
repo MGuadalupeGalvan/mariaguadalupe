@@ -18,7 +18,7 @@ Before INSEAD, I was on the faculty of Columbia Business School. I have a PhD in
 
 ## Research
 
-I study how firms organize themselves, and how they adapt when the world around them changes: when competition increases, ownership changes, minimum wages rise, or new ways of working such as agile appear. I look at what this means for firms' productivity and innovation, and for the people who work in them: their pay, their skills, and the norms and culture they work in. I use large firm-level datasets and field experiments with organizations.
+I study how firms organize themselves, and how they adapt when the world around them changes: when competition increases, ownership changes, minimum wages rise, or new ways of working such as agile appear. I look at what this means for firms' productivity and innovation, and for the people who work in them. I use large firm-level datasets and field experiments with organizations.
 
 ## Academic leadership
 

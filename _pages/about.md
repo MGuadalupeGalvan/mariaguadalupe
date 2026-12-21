@@ -12,7 +12,7 @@ I am currently President of the Society for Institutional and Organizational Eco
 
 I study how firms organize themselves, and what that means for their performance and for the people who work in them. My research covers pay and incentives, hierarchies, corporate governance, mergers and multinationals, innovation, and culture inside organizations. I work with large firm-level datasets and run field experiments with organizations. My current projects are on minimum wages and firms, innovation and productivity, and how workplace norms affect people and teams.
 
-I bring this research into policy. In France, I am a member of the Expert Group that advises the Prime Minister on setting the minimum wage. In Spain, I am a member of the Productivity Board, an independent body set up by the government, which reports each year on productivity.
+I bring this research into policy. My goal is to incorporate firms' organizational responses into policy decisions. In France, I am a member of the Expert Group that advises the Prime Minister on setting the minimum wage. In Spain, I am a member of the Productivity Board, an independent body set up by the government, which reports each year on productivity.
 
 With Joe Salvatore, I also created *Her Opponent*, a play that restaged the 2016 US presidential debates with the genders of the candidates reversed. It ran Off-Broadway in 2017.
 

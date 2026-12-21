@@ -115,10 +115,12 @@ working_papers:
     topic: norms
     with: "Silvia Castro and Florian Englmaier"
     ref: "R&R at *Management Science*"
+    links: [["SSRN", "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4141538"]]
   - title: "The Perfect Match: Assortative Matching in Mergers and Acquisitions"
     topic: boundaries
     with: "Veronica Rappoport, Bernard Salanié and Catherine Thomas"
     ref: "R&R at the *Journal of Political Economy*"
+    links: [["LSE discussion paper", "https://cep.lse.ac.uk/_new/publications/abstract.asp?index=11285"]]
   - title: "Competition and Private Benefits of Control"
     topic: governance
     with: "Fangzhou Shi and Francisco Pérez-González"

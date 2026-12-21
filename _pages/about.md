@@ -7,7 +7,7 @@ side:
   - "Professor of Economics, INSEAD"
   - "Boulevard de Constance<br>77305 Fontainebleau, France"
   - "maria dot guadalupe<br>at insead dot edu"
-  - "[INSEAD profile](https://www.insead.edu/faculty/maria-guadalupe)"
+  - "[INSEAD profile](https://www.insead.edu/faculty/maria-guadalupe)<br>[Google Scholar](https://scholar.google.com/citations?user=575821QAAAAJ)"
 redirect_from:
   - /about/
 ---

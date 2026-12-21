@@ -28,6 +28,8 @@ In the press: [Le groupe d’experts sur le smic s’inquiète de la « smicardi
 
 **President of SIOE.** I am now President of the [Society for Institutional and Organizational Economics](https://www.sioe.org/about).
 
+**September.** With Ricard Gil, I co-organized the CEPR meeting in organizational economics, the [Joint Workshop on Incentives, Management and Organization and Entrepreneurship, Strategy and Firm Dynamics](https://cepr.org/events/event-series/incentives-management-and-organisation-imo-entrepreneurship-strategy-and-firm-7), at IESE Business School in Barcelona, 17–18 September. Andreu Mas-Colell gave the keynote.
+
 **July.** I hosted the [30th Annual SIOE Conference](https://www.sioe.org/conference/2026/program/print) at INSEAD in Fontainebleau, 13–15 July.
 
 **March.** The Spanish Productivity Board, of which I am a member, published its [first annual report](https://agendapublica.sobrevia.net/gestiobeta/arxius/agendapublica/documents/1772639965Informe%20anual%20Consejo%20Productividad%20de%20Espan%CC%83a.pdf) (in Spanish).
